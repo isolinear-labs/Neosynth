@@ -10,6 +10,7 @@
 
 ### Dependencies
 - Bump `mongoose` from 9.13.0 to 9.13.1 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183))
+- Bump `cross-spawn` from 7.0.6 to 7.1.2 ([#185](https://github.com/isolinear-labs/Neosynth/pull/185))
 
 ## [v1.2.5] - 2026-11-24
 
