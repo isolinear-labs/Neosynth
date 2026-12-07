@@ -9,7 +9,7 @@
 ### Docs
 
 ### Dependencies
-- Bump `mongoose` from 9.13.0 to 9.13.1 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183))
+- Bump `mongoose` from 9.13.0 to 9.13.2 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183), [#189](https://github.com/isolinear-labs/Neosynth/pull/189))
 - Bump `minimatch` from 11.0.9 to 11.0.10 ([#184](https://github.com/isolinear-labs/Neosynth/pull/184))
 
 ## [v1.2.5] - 2026-11-24
