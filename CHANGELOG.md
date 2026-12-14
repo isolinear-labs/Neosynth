@@ -9,8 +9,10 @@
 ### Docs
 
 ### Dependencies
-- Bump `mongoose` from 9.13.0 to 9.13.1 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183))
+- Bump `mongoose` from 9.13.0 to 9.13.4 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183), [#191](https://github.com/isolinear-labs/Neosynth/pull/191))
 - Bump `minimatch` from 11.0.9 to 11.0.10 ([#184](https://github.com/isolinear-labs/Neosynth/pull/184))
+- Bump `express-rate-limit` from 8.7.5 to 8.7.6 ([#191](https://github.com/isolinear-labs/Neosynth/pull/191))
+- Bump `helmet` from 8.3.0 to 9.0.0 ([#191](https://github.com/isolinear-labs/Neosynth/pull/191))
 
 ## [v1.2.5] - 2026-11-24
 
