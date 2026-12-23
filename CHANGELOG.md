@@ -10,7 +10,7 @@
 ### Docs
 
 ### Dependencies
-- Bump `eslint` from 10.16.0 to 10.17.0 ([#193](https://github.com/isolinear-labs/Neosynth/pull/193))
+- Bump `eslint` from 10.16.0 to 10.17.0 ([#193](https://github.com/isolinear-labs/Neosynth/pull/193), [#201](https://github.com/isolinear-labs/Neosynth/pull/201))
 - Bump `mongoose` from 9.13.0 to 9.13.6 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183), [#195](https://github.com/isolinear-labs/Neosynth/pull/195))
 - Bump `express-rate-limit` from 8.7.5 to 8.7.6 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
 - Bump `helmet` from 8.3.0 to 9.0.0 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
