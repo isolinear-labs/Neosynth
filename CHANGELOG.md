@@ -15,6 +15,8 @@
 - Bump `sanitize-html` from 2.18.2 to 2.19.0 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
 - Bump `cross-spawn` from 7.0.6 to 7.1.2 ([#185](https://github.com/isolinear-labs/Neosynth/pull/185), [#186](https://github.com/isolinear-labs/Neosynth/pull/186))
 - Bump `minimatch` from 11.0.9 to 11.0.10 ([#184](https://github.com/isolinear-labs/Neosynth/pull/184), [#187](https://github.com/isolinear-labs/Neosynth/pull/187))
+- Bump `domutils` (transitive, via `sanitize-html`) from 3.2.2 to 4.1.2 and `htmlparser2` from 10.1.0 to 12.0.0 — resolves GHSA-42h4-gpjh-8xhf and GHSA-67qx-9g9r-35qr (high severity), plus GHSA-qx47-vpjg-465w, GHSA-f3vc-4w2g-4762, GHSA-5pwf-qwq7-cwxj, and GHSA-pvqx-4ghw-x6gp (moderate severity)
+- Override `glob` (transitive, dev-only via `jest`) to `^14.0.6` — resolves GHSA-3g3m-2fjr-6pw4 and GHSA-qxr8-q827-836c (moderate severity)
 
 ## [v1.2.5] - 2026-11-24
 
