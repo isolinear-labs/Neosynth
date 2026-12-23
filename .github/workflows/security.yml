@@ -63,7 +63,7 @@ jobs:
         fi
     
     - name: Upload audit results
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: npm-audit-backend
         path: backend/audit-results.json
@@ -91,7 +91,7 @@ jobs:
           --exclude "**/tests/**"
     
     - name: Upload OWASP results
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: owasp-dependency-check
         path: reports/
@@ -135,7 +135,7 @@ jobs:
         fi
     
     - name: Upload build log
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       if: always()
       with:
         name: docker-build-log
@@ -195,7 +195,7 @@ jobs:
         echo "License check passed"
     
     - name: Upload license report
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: license-report
         path: backend-licenses.json
@@ -340,7 +340,7 @@ jobs:
         echo "Scan completed at: $(date)" >> security-summary.md
 
     - name: Upload security summary
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: security-summary
         path: security-summary.md
