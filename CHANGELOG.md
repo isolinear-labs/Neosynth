@@ -3,11 +3,17 @@
 ## [Unreleased]
 
 ### Enhancements
-- (docker) Smaller production image: install from the lockfile and leave out development dependencies ([#199](https://github.com/isolinear-labs/Neosynth/pull/199))
 
 ### Bug Fixes
 
 ### Docs
+
+### Dependencies
+
+## [v1.3.0] - 2026-12-23
+
+### Enhancements
+- (docker) Smaller production image: install from the lockfile and leave out development dependencies ([#199](https://github.com/isolinear-labs/Neosynth/pull/199))
 
 ### Dependencies
 - Bump `eslint` from 10.16.0 to 10.17.0 ([#193](https://github.com/isolinear-labs/Neosynth/pull/193), [#201](https://github.com/isolinear-labs/Neosynth/pull/201))
