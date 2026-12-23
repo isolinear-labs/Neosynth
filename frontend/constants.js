@@ -2,7 +2,7 @@
  * NeoSynth Application Constants
  */
 
-export const VERSION = '1.2.5';
+export const VERSION = '1.3.0';
 export const SYSTEM_NAME = 'NeoSynth System';
 export const BUILD_STATUS = '';
 
