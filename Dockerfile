@@ -15,7 +15,7 @@ WORKDIR /app
 
 # Copy package files
 COPY backend/package*.json /app/backend/
-RUN cd /app/backend && npm install
+RUN cd /app/backend && npm ci --omit=dev
 
 # Copy application code
 COPY backend/ /app/backend/

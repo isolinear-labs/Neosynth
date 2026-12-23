@@ -3,15 +3,24 @@
 ## [Unreleased]
 
 ### Enhancements
+- (docker) Smaller production image: install from the lockfile and leave out development dependencies ([#199](https://github.com/isolinear-labs/Neosynth/pull/199))
 
 ### Bug Fixes
 
 ### Docs
 
 ### Dependencies
-- Bump `mongoose` from 9.13.0 to 9.13.1 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183))
-- Bump `minimatch` from 11.0.9 to 11.0.10 ([#184](https://github.com/isolinear-labs/Neosynth/pull/184))
 - Bump `eslint` from 10.16.0 to 10.17.0 ([#193](https://github.com/isolinear-labs/Neosynth/pull/193))
+- Bump `mongoose` from 9.13.0 to 9.13.6 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183), [#195](https://github.com/isolinear-labs/Neosynth/pull/195))
+- Bump `express-rate-limit` from 8.7.5 to 8.7.6 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
+- Bump `helmet` from 8.3.0 to 9.0.0 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
+- Bump `sanitize-html` from 2.18.2 to 2.19.0 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
+- Bump `cross-spawn` from 7.0.6 to 7.1.2 ([#185](https://github.com/isolinear-labs/Neosynth/pull/185), [#186](https://github.com/isolinear-labs/Neosynth/pull/186))
+- Bump `minimatch` from 11.0.9 to 11.0.10 ([#184](https://github.com/isolinear-labs/Neosynth/pull/184), [#187](https://github.com/isolinear-labs/Neosynth/pull/187))
+- Bump `domutils` (transitive, via `sanitize-html`) from 3.2.2 to 4.1.2 and `htmlparser2` from 10.1.0 to 12.0.0 — resolves GHSA-42h4-gpjh-8xhf and GHSA-67qx-9g9r-35qr (high severity), plus GHSA-qx47-vpjg-465w, GHSA-f3vc-4w2g-4762, GHSA-5pwf-qwq7-cwxj, and GHSA-pvqx-4ghw-x6gp (moderate severity) [#196](https://github.com/isolinear-labs/Neosynth/pull/196)
+- Override `glob` (transitive, dev-only via `jest`) to `^14.0.6` — resolves GHSA-3g3m-2fjr-6pw4 and GHSA-qxr8-q827-836c (moderate severity) [#196](https://github.com/isolinear-labs/Neosynth/pull/196)
+- Bump `actions/setup-node` from 7.1.0 to 7.2.0 ([#188](https://github.com/isolinear-labs/Neosynth/pull/188))
+- Bump `stefanzweifel/git-auto-commit-action` from 7.2.1 to 7.3.1 ([#190](https://github.com/isolinear-labs/Neosynth/pull/190))
 
 ## [v1.2.5] - 2026-11-24
 
