@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Enhancements
+- (docker) Smaller production image: install from the lockfile and leave out development dependencies ([#199](https://github.com/isolinear-labs/Neosynth/pull/199))
 
 ### Bug Fixes
 
