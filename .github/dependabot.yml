@@ -12,6 +12,10 @@ updates:
         dependency-type: "development"
       production-dependencies:
         dependency-type: "production"
+    ignore:
+      # Jest 30 uses Babel 7, so Babel 8 plugins fail to install. Remove once Jest moves to Babel 8.
+      - dependency-name: "@babel/*"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "npm"
     directory: "/frontend"
