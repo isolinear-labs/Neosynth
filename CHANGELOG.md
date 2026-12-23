@@ -10,7 +10,7 @@
 ### Docs
 
 ### Dependencies
-- Bump `eslint` from 10.16.0 to 10.17.0 ([#193](https://github.com/isolinear-labs/Neosynth/pull/193))
+- Bump `eslint` from 10.16.0 to 10.17.0 ([#193](https://github.com/isolinear-labs/Neosynth/pull/193), [#198](https://github.com/isolinear-labs/Neosynth/pull/198))
 - Bump `mongoose` from 9.13.0 to 9.13.6 ([#183](https://github.com/isolinear-labs/Neosynth/pull/183), [#195](https://github.com/isolinear-labs/Neosynth/pull/195))
 - Bump `express-rate-limit` from 8.7.5 to 8.7.6 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
 - Bump `helmet` from 8.3.0 to 9.0.0 ([#195](https://github.com/isolinear-labs/Neosynth/pull/195))
@@ -21,6 +21,8 @@
 - Override `glob` (transitive, dev-only via `jest`) to `^14.0.6` — resolves GHSA-3g3m-2fjr-6pw4 and GHSA-qxr8-q827-836c (moderate severity) [#196](https://github.com/isolinear-labs/Neosynth/pull/196)
 - Bump `actions/setup-node` from 7.1.0 to 7.2.0 ([#188](https://github.com/isolinear-labs/Neosynth/pull/188))
 - Bump `stefanzweifel/git-auto-commit-action` from 7.2.1 to 7.3.1 ([#190](https://github.com/isolinear-labs/Neosynth/pull/190))
+- Bump `@babel/plugin-transform-export-namespace-from` from 7.29.17 to 8.1.5 ([#198](https://github.com/isolinear-labs/Neosynth/pull/198))
+- Bump `@babel/plugin-transform-modules-commonjs` from 7.29.17 to 8.1.5 ([#198](https://github.com/isolinear-labs/Neosynth/pull/198))
 
 ## [v1.2.5] - 2026-11-24
 
