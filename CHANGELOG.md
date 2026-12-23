@@ -21,6 +21,7 @@
 - Override `glob` (transitive, dev-only via `jest`) to `^14.0.6` — resolves GHSA-3g3m-2fjr-6pw4 and GHSA-qxr8-q827-836c (moderate severity) [#196](https://github.com/isolinear-labs/Neosynth/pull/196)
 - Bump `actions/setup-node` from 7.1.0 to 7.2.0 ([#188](https://github.com/isolinear-labs/Neosynth/pull/188))
 - Bump `stefanzweifel/git-auto-commit-action` from 7.2.1 to 7.3.1 ([#190](https://github.com/isolinear-labs/Neosynth/pull/190))
+- Bump `trufflesecurity/trufflehog` from 3.100.1 to 3.100.2 ([#192](https://github.com/isolinear-labs/Neosynth/pull/192))
 
 ## [v1.2.5] - 2026-11-24
 
