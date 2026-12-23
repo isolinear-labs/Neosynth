@@ -32,6 +32,8 @@
         "swagger-ui-express": "^5.0.1"
     },
     "devDependencies": {
+        "@babel/plugin-transform-export-namespace-from": "^7.29.17",
+        "@babel/plugin-transform-modules-commonjs": "^7.29.17",
         "@eslint/js": "^10.0.1",
         "eslint": "^10.16.0",
         "jest": "^30.5.1",
@@ -40,9 +42,9 @@
     },
     "overrides": {
         "js-yaml": "^4.3.0",
-        "htmlparser2": "^10.1.0",
         "postcss": "^8.5.18",
-        "minimatch": "^11.0.5"
+        "minimatch": "^11.0.5",
+        "glob": "^14.0.6"
     },
     "jest": {
         "testEnvironment": "node",
@@ -54,6 +56,21 @@
             "middleware/**/*.js",
             "models/**/*.js",
             "!node_modules/**"
+        ],
+        "transform": {
+            "[/\\\\]node_modules[/\\\\](htmlparser2|domutils|domhandler|dom-serializer|domelementtype|entities)[/\\\\].+\\.js$": [
+                "babel-jest",
+                {
+                    "plugins": [
+                        "@babel/plugin-transform-export-namespace-from",
+                        "@babel/plugin-transform-modules-commonjs"
+                    ]
+                }
+            ],
+            "\\.[jt]sx?$": "babel-jest"
+        },
+        "transformIgnorePatterns": [
+            "/node_modules/(?!(htmlparser2|domutils|domhandler|dom-serializer|domelementtype|entities)/)"
         ]
     }
 }
