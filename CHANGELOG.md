@@ -19,6 +19,7 @@
 - Bump `domutils` (transitive, via `sanitize-html`) from 3.2.2 to 4.1.2 and `htmlparser2` from 10.1.0 to 12.0.0 — resolves GHSA-42h4-gpjh-8xhf and GHSA-67qx-9g9r-35qr (high severity), plus GHSA-qx47-vpjg-465w, GHSA-f3vc-4w2g-4762, GHSA-5pwf-qwq7-cwxj, and GHSA-pvqx-4ghw-x6gp (moderate severity) [#196](https://github.com/isolinear-labs/Neosynth/pull/196)
 - Override `glob` (transitive, dev-only via `jest`) to `^14.0.6` — resolves GHSA-3g3m-2fjr-6pw4 and GHSA-qxr8-q827-836c (moderate severity) [#196](https://github.com/isolinear-labs/Neosynth/pull/196)
 - Bump `actions/setup-node` from 7.1.0 to 7.2.0 ([#188](https://github.com/isolinear-labs/Neosynth/pull/188))
+- Bump `stefanzweifel/git-auto-commit-action` from 7.2.1 to 7.3.1 ([#190](https://github.com/isolinear-labs/Neosynth/pull/190))
 
 ## [v1.2.5] - 2026-11-24
 
