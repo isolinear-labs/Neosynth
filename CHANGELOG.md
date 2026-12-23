@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Enhancements
+- (docker) Smaller production image: install from the lockfile and leave out development dependencies
 
 ### Bug Fixes
 
