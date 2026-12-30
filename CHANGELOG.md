@@ -9,6 +9,7 @@
 ### Docs
 
 ### Dependencies
+- Bump `minimatch` from 11.0.10 to 11.0.31 ([#204](https://github.com/isolinear-labs/Neosynth/pull/204))
 
 ## [v1.3.0] - 2026-12-23
 
