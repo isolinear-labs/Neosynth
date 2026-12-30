@@ -10,6 +10,7 @@
 
 ### Dependencies
 - Bump `minimatch` from 11.0.10 to 11.0.31 ([#204](https://github.com/isolinear-labs/Neosynth/pull/204))
+- Bump `trufflesecurity/trufflehog` from 3.100.2 to 3.101.0 ([#203](https://github.com/isolinear-labs/Neosynth/pull/203))
 
 ## [v1.3.0] - 2026-12-23
 
